@@ -1,0 +1,4 @@
+n,nine_normal,nine_adjusted,house_sales_normal,house_sales_adjusted,width_ratio
+100,89.5 (83.8),92.3 (88.6),62.0,73.7,1.16
+500,94.1 (91.6),95.1 (93.2),75.3,81.7,1.05
+2000,94.7 (92.5),94.8 (92.4),86.7,89.0,1.02

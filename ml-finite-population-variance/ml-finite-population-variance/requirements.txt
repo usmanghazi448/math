@@ -1,0 +1,9 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+# only for scripts/download_data.py
+pyreadr==0.5.9
+rdata==1.1.0
+# only for tests
+pytest

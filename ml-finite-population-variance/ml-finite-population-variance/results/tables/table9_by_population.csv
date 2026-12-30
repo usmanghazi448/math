@@ -1,0 +1,31 @@
+population,n,coverage_normal,coverage_adjusted,width_ratio
+Bike sharing,100,89.6,92.6,1.173
+Bike sharing,500,94.6,94.8,1.032
+Bike sharing,2000,92.5,92.4,1.009
+Power plant,100,91.4,92.2,1.027
+Power plant,500,94.4,94.6,1.008
+Power plant,2000,95.2,95.1,1.003
+Appliances,100,83.8,92.0,1.449
+Appliances,500,91.6,96.0,1.115
+Appliances,2000,93.7,94.0,1.029
+Schools,100,92.8,94.2,1.033
+Schools,500,93.4,93.2,1.007
+Schools,2000,95.2,95.2,1.002
+Housing,100,94.0,95.4,1.076
+Housing,500,94.8,95.6,1.016
+Housing,2000,95.6,95.2,1.004
+Earnings,100,88.8,91.0,1.148
+Earnings,500,95.6,96.8,1.036
+Earnings,2000,95.0,95.6,1.01
+Diamonds,100,86.2,88.6,1.145
+Diamonds,500,94.4,95.0,1.036
+Diamonds,2000,94.8,95.0,1.011
+Health,100,89.2,92.8,1.164
+Health,500,92.8,94.4,1.067
+Health,2000,93.0,93.6,1.018
+Food,100,89.667,92.0,1.058
+Food,500,95.333,95.333,1.016
+Food,2000,97.333,97.333,1.004
+House sales,100,62.0,73.667,1.325
+House sales,500,75.333,81.667,1.163
+House sales,2000,86.667,89.0,1.142

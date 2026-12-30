@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Machine-Learning-Assisted Estimation of a Finite-Population Variance under Simple Random Sampling: Theory and a Benchmark Study"
+type: software
+license: MIT
+date-released: 2026-12-30
+authors:
+  - {family-names: Azhar, given-names: Muhammad}
+  - {family-names: Riaz, given-names: Naureen}
+  - {family-names: Ahmad, given-names: Muhammad Usman}
+  - {family-names: Azeem, given-names: Waqar}
+  - {family-names: Dewi, given-names: Deshinta Arrova}
+  - {family-names: Amjad, given-names: Adeen}
